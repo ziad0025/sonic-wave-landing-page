@@ -1,0 +1,119 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #FFFFFF;
+    font-family: 'cairo', sans-serif;
+}
+body {
+    direction: rtl; /* لجعل الاتجاه من اليمين لليسار */
+    line-height: 1.6;
+    background-color: #121212;
+    
+}
+nav{
+    padding: 10px;
+    background: #333;
+}
+nav ul {
+    display: flex;
+    list-style:none;
+    gap: 50px  ;
+    justify-content: center;
+   
+}
+nav ul li a {
+     text-decoration-line:none;
+    transition: 1.5s;
+    font-size: larger;
+
+}
+
+
+.hero {
+    display: flex;
+    gap : 100px ; 
+    justify-content: center;
+    margin: 65px ;
+
+}
+.hero div {
+    line-height: 2;
+}
+button { 
+    background-color: #00ADB5;
+    padding: 7.5px;
+    border-radius: 15px;
+    border-style: none;
+    margin-top: 30px;
+    box-shadow: #00ADB5 1px 1px 20px;
+    transition: 1s;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+img {
+    border-radius: 30px;
+    box-shadow: #fff56b 2px 3px 35px;
+    transition: 1.5s;
+}
+.المميزات {
+    display: flex;
+    gap:50px ;
+    justify-content: center;
+    margin-top: 100px;
+
+}
+
+
+.s-feature {
+   padding: 55px;
+    border-radius: 30px;
+    background-color: #1E1E1E;
+    text-align: center;
+    line-height: 2.5;
+    box-shadow: #757575 1px 1px 25px ;
+    
+
+}
+
+footer{
+    text-align: center;
+    margin-bottom: 0px;
+    background-color: #000;
+    
+}
+nav ul a:hover {
+    color: #00ADB5;
+
+}
+button:hover {
+    transform: scale(1.1); 
+
+}
+img:hover { 
+    transform: scale(1.1);
+   
+}
+/* عندما يكون عرض الشاشة 768 بكسل أو أقل (جهاز تابلت أو موبايل) */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column; /* اجعل الصورة تحت الكلام */
+        text-align: center;
+        margin: 20px;
+    }
+
+    .المميزات {
+        flex-direction: column; /* اجعل كروت المميزات تحت بعضها */
+        align-items: center;
+    }
+
+    .عزل, .بطاريه, .التصميم {
+        width: 90%; /* اجعل الكارت يأخذ عرض الشاشة تقريباً */
+    }
+
+    nav ul {
+        gap: 15px; /* قلل المسافات بين الروابط في الموبايل */
+        font-size: 14px;
+    }
+}
+
